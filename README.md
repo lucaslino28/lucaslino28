@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou o Lucas
 
-<!--
-**lucaslino28/lucaslino28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Ciência da Computação na FIAP e atualmente estou focado em desenvolver uma base sólida em programação e engenharia de software.
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Estudante de Ciência da Computação na FIAP
+- 💼 Estagiário na área de Suporte e Sistemas
+- 💻 Atualmente estudando C#, .NET e Python
+- 🚀 Interesse em desenvolvimento de software, backend e aplicações web
+- 📚 Desenvolvendo meus conhecimentos por meio de projetos acadêmicos e pessoais
+
+## Tecnologias
+
+- C#
+- .NET
+- Python
+- MySQL
+- Git
+- GitHub
+
+## Projetos em destaque
+
+- **GoodWe** — plataforma de gerenciamento de recarga de veículos elétricos desenvolvida em um Challenge da FIAP
+- **FIAP Ciência da Computação** — exercícios, atividades e projetos desenvolvidos durante a graduação
+- **Lógica de Programação com C#** — estudos e exercícios voltados para fundamentos de programação
